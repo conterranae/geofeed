@@ -1,4 +1,4 @@
-# Geofeed generated 2026-12-01 00:20:41 
+# Geofeed generated 2026-12-02 00:20:43 
 # prefix,country,region,city
 24.204.24.0/24,US,TX,Longview
 24.204.24.128/29,US,TX,Longview
@@ -2266,6 +2266,7 @@
 157.185.8.110/31,US,LA,Shreveport
 157.185.8.112/31,US,LA,Shreveport
 157.185.8.114/31,US,LA,Shreveport
+157.185.8.116/31,US,LA,Shreveport
 157.185.8.118/31,US,LA,Shreveport
 157.185.8.120/31,US,LA,Shreveport
 157.185.8.122/31,US,LA,Shreveport
@@ -2295,6 +2296,9 @@
 157.185.8.220/31,US,LA,Shreveport
 157.185.8.222/31,US,LA,Shreveport
 157.185.8.224/29,US,LA,Shreveport
+157.185.8.232/31,US,LA,Shreveport
+157.185.8.234/31,US,LA,Shreveport
+157.185.8.236/31,US,LA,Shreveport
 157.185.9.0/24,US,LA,Lafayette
 157.185.9.0/31,US,LA,Lafayette
 157.185.9.2/31,US,LA,Lafayette
@@ -2590,8 +2594,10 @@
 157.185.37.158/31,US,TX,El Paso
 157.185.37.160/29,US,TX,El Paso
 157.185.37.168/31,US,TX,El Paso
+157.185.37.172/31,US,TX,El Paso
 157.185.37.176/31,US,TX,El Paso
 157.185.37.184/31,US,TX,El Paso
+157.185.37.186/31,US,TX,El Paso
 157.240.76.34/31,US,TX,Dallas
 163.77.144.190/31,US,TX,Dallas
 169.254.0.0/24,US,NC,Sanford
