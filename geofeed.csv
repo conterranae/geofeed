@@ -1,4 +1,4 @@
-# Geofeed generated 2026-12-17 00:20:41 
+# Geofeed generated 2026-12-18 00:20:38 
 # prefix,country,region,city
 24.204.24.0/24,US,TX,Longview
 24.204.24.128/29,US,TX,Longview
@@ -1661,6 +1661,7 @@
 139.180.63.128/25,US,NC,Charlotte
 142.251.202.8/31,US,TX,Dallas
 157.185.0.0/18,US,TX,Dallas
+157.185.0.0/31,US,TX,Dallas
 157.185.0.2/31,US,TX,Dallas
 157.185.0.4/31,US,TX,Dallas
 157.185.0.6/31,US,TX,Dallas
@@ -1713,13 +1714,11 @@
 157.185.0.128/29,US,TX,Dallas
 157.185.0.136/31,US,TX,Dallas
 157.185.0.138/31,US,TX,Dallas
-157.185.0.140/31,US,TX,Dallas
 157.185.0.142/31,US,TX,Dallas
 157.185.0.152/29,US,TX,Dallas
 157.185.0.160/30,US,TX,Dallas
 157.185.0.164/31,US,TX,Dallas
 157.185.0.166/31,US,TX,Dallas
-157.185.0.168/31,US,TX,Dallas
 157.185.0.170/31,US,TX,Dallas
 157.185.0.176/31,US,TX,Dallas
 157.185.0.178/31,US,TX,Dallas
@@ -1972,6 +1971,7 @@
 157.185.4.156/30,US,TX,Longview
 157.185.4.160/27,US,TX,Kilgore
 157.185.4.192/31,US,TX,Longview
+157.185.4.194/31,US,TX,Longview
 157.185.4.196/31,US,TX,Longview
 157.185.4.198/31,US,TX,Longview
 157.185.4.200/31,US,TX,Longview
@@ -2049,7 +2049,6 @@
 157.185.5.160/30,US,LA,Shreveport
 157.185.5.164/31,US,LA,Shreveport
 157.185.5.166/31,US,LA,Shreveport
-157.185.5.168/31,US,LA,Shreveport
 157.185.5.170/31,US,LA,Shreveport
 157.185.5.172/31,US,LA,Shreveport
 157.185.5.174/31,US,LA,Shreveport
@@ -2148,7 +2147,6 @@
 157.185.6.154/31,US,LA,Lafayette
 157.185.6.156/31,US,LA,Lafayette
 157.185.6.158/31,US,LA,Lafayette
-157.185.6.160/31,US,LA,Lafayette
 157.185.6.162/31,US,LA,Lafayette
 157.185.6.164/30,US,LA,Lafayette
 157.185.6.168/31,US,LA,Lafayette
@@ -2156,7 +2154,6 @@
 157.185.6.172/31,US,LA,Lafayette
 157.185.6.174/31,US,LA,Lafayette
 157.185.6.176/29,US,LA,Lafayette
-157.185.6.184/31,US,LA,Lafayette
 157.185.6.186/31,US,LA,Lafayette
 157.185.6.188/31,US,LA,Lafayette
 157.185.6.190/31,US,LA,Lafayette
@@ -2167,10 +2164,8 @@
 157.185.6.202/31,US,LA,Lafayette
 157.185.6.204/31,US,LA,Lafayette
 157.185.6.206/31,US,LA,Lafayette
-157.185.6.208/29,US,LA,Lafayette
 157.185.6.208/31,US,LA,Lafayette
 157.185.6.216/31,US,LA,Lafayette
-157.185.6.218/31,US,LA,Lafayette
 157.185.6.220/30,US,LA,Lafayette
 157.185.6.226/31,US,LA,Lafayette
 157.185.6.228/31,US,LA,Lafayette
@@ -2330,7 +2325,9 @@
 157.185.9.40/31,US,LA,Lafayette
 157.185.9.42/31,US,LA,Lafayette
 157.185.9.44/31,US,LA,Lafayette
+157.185.9.46/31,US,LA,Lafayette
 157.185.9.48/29,US,LA,Lafayette
+157.185.9.56/31,US,LA,Lafayette
 157.185.9.58/31,US,LA,Lafayette
 157.185.9.60/31,US,LA,Lafayette
 157.185.9.62/31,US,LA,Lafayette
@@ -3460,7 +3457,6 @@
 216.45.5.76/30,US,NC,Charlotte
 216.45.5.80/29,US,NC,Charlotte
 216.45.5.88/29,US,NC,Charlotte
-216.45.5.96/29,US,NC,Charlotte
 216.45.5.104/31,US,NC,Charlotte
 216.45.5.106/31,US,NC,Charlotte
 216.45.5.108/30,US,NC,Charlotte
@@ -5002,6 +4998,7 @@
 2604:8e80::10:18:13:2/127,US,LA,Roanoke
 2604:8e80::10:18:13:4/127,US,LA,Roanoke
 2604:8e80::10:18:15:8/127,US,LA,Shreveport
+2604:8e80::10:18:15:254/127,US,AL,Mobile
 2604:8e80::10:18:16:8/127,US,LA,Minden
 2604:8e80::10:18:20:0/127,US,LA,Opelousas
 2604:8e80::10:18:20:6/127,US,LA,Eunice
@@ -5074,6 +5071,7 @@
 2604:8e80::10:18:253:76/128,US,LA,Shreveport
 2604:8e80::10:18:255:76/128,US,LA,Shreveport
 2604:8e80::10:22:250:11/128,US,AL,Mobile
+2604:8e80::10:22:251:11/128,US,AL,Mobile
 2604:8e80::10:28:0:66/127,US,TX,Dallas
 2604:8e80::10:28:0:68/127,US,TX,Dallas
 2604:8e80::10:28:0:70/127,US,TX,Dallas
@@ -5107,7 +5105,6 @@
 2604:8e80::10:28:74:2/127,US,TX,Sanantonio
 2604:8e80::10:28:74:4/127,US,TX,Sanantonio
 2604:8e80::10:28:74:6/127,US,TX,Sanantonio
-2604:8e80::10:28:74:8/127,US,TX,Sanantonio
 2604:8e80::10:28:74:10/127,US,TX,Sanantonio
 2604:8e80::10:28:94:2/127,US,TX,Sanantonio
 2604:8e80::10:28:94:8/127,US,TX,Richmnrnbg
