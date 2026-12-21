@@ -1,4 +1,4 @@
-# Geofeed generated 2026-12-20 00:20:38 
+# Geofeed generated 2026-12-21 00:20:53 
 # prefix,country,region,city
 24.204.24.0/24,US,TX,Longview
 24.204.24.128/29,US,TX,Longview
@@ -3033,7 +3033,7 @@
 208.77.168.48/28,US,NC,Charlotte
 208.77.168.64/30,US,NC,Charlotte
 208.77.168.68/31,US,NC,Charlotte
-208.77.168.72/30,US,NC,Charlotte
+208.77.168.72/30,US,NC,Durham
 208.77.168.76/31,US,NC,Charlotte
 208.77.168.78/32,US,NC,Charlotte
 208.77.168.80/30,US,NC,Charlotte
@@ -4982,21 +4982,12 @@
 2001:504:0:5::/64,US,TX,Dallas
 2001:550:2:31::d2:0/112,US,TX,Dallas
 2001:550:2:42::e:0/112,US,TX,El Paso
-2001:550:2:6f::22:0/112,US,NC,Charlotte
 2001:4860:1:1::ff2/127,US,TX,Dallas
 2001:4860:1:1::1600/127,US,TX,Dallas
 2602:fcc9:777::/48,US,TX,Kilgore
 2602:fd58:1::/48,US,TX,Texarkana
 2604:8e80::/32,US,TX,Dallas
 2604:8e80::a12:250c/127,US,LA,Roanoke
-2604:8e80::10:0:4:0/127,US,NC,Charlotte
-2604:8e80::10:12:0:4/127,US,NC,Charlotte
-2604:8e80::10:12:0:8/127,US,NC,Charlotte
-2604:8e80::10:12:0:10/127,US,NC,Charlotte
-2604:8e80::10:12:0:12/127,US,NC,Charlotte
-2604:8e80::10:12:252:0/128,US,NC,Charlotte
-2604:8e80::10:12:253:0/128,US,NC,Charlotte
-2604:8e80::10:12:254:0/128,US,NC,Charlotte
 2604:8e80::10:18:5:4/127,US,LA,Mamou
 2604:8e80::10:18:9:12/127,US,LA,Marksville
 2604:8e80::10:18:9:18/127,US,LA,Marksville
@@ -5154,7 +5145,6 @@
 2604:8e80:0:1::100/127,US,TX,Dallas
 2604:8e80:0:1::102/127,US,TX,El Paso
 2604:8e80:0:1::104/127,US,TX,El Paso
-2604:8e80:0:1::144/127,US,NC,Charlotte
 2604:8e80:0:1::156/127,US,TX,El Paso
 2604:8e80:0:1::160/126,US,TX,Kilgore
 2604:8e80:0:4::/64,US,,
@@ -5172,25 +5162,12 @@
 2604:8e80:3400::6/127,US,TX,El Paso
 2604:8e80:3400::a/127,US,TX,El Paso
 2604:8e80:3400::c/127,US,NM,Gallup
-2604:8e80:3500::/126,US,NC,Charlotte
 2604:8e80:3500::4/127,US,LA,Lafayette
 2604:8e80:3600::/126,US,LA,Shreveport
 2604:8e80:3600::/127,US,TX,Longview
 2604:8e80:3700::/40,US,LA,Shreveport
 2604:8e80:3700::/127,US,LA,Shreveport
 2606:8380::/48,US,TX,Longview
-2606:b980::/32,US,NC,Charlotte
-2606:b980:100::/127,US,NC,Charlotte
-2606:b980:100::2/127,US,NC,Charlotte
-2606:b980:100::4/127,US,NC,Charlotte
-2606:b980:100::6/127,US,NC,Charlotte
-2606:b980:100::8/125,US,NC,Charlotte
-2606:b980:100::10/127,US,NC,Charlotte
-2606:b980:100::12/127,US,NC,Charlotte
-2606:b980:100::14/126,US,NC,Charlotte
-2606:b980:100::18/127,US,NC,Charlotte
-2606:b980:102::/64,US,NC,Charlotte
-2606:b980:800::/127,US,NC,Charlotte
 2620:0:1cff:dead:beee::1102/127,US,TX,Dallas
 2620:0:1cff:dead:beee::24f0/127,US,TX,Dallas
 199.83.231.117/32,US,NM,Las Cruces
