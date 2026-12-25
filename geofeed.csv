@@ -1,4 +1,4 @@
-# Geofeed generated 2026-12-24 00:21:11 
+# Geofeed generated 2026-12-25 00:20:55 
 # prefix,country,region,city
 24.204.24.0/24,US,TX,Longview
 24.204.24.128/29,US,TX,Longview
@@ -664,7 +664,6 @@
 69.63.161.32/28,US,LA,Alexandria
 69.63.161.48/28,US,TX,Texarkana
 69.63.161.64/30,US,TX,El Paso
-69.63.161.68/30,US,LA,Roanoke
 69.63.161.72/29,US,TX,Kilgore
 69.63.161.80/29,US,TX,Texarkana
 69.63.161.88/29,US,TX,Hudson
@@ -5055,7 +5054,7 @@
 2604:8e80::10:18:76:16/127,US,LA,Shreveport
 2604:8e80::10:18:78:2/127,US,LA,St Landry
 2604:8e80::10:18:78:4/127,US,LA,St Landry
-2604:8e80::10:18:87:252/127,US,LA,Shreveport
+2604:8e80::10:18:87:252/127,US,LA,Mansura
 2604:8e80::10:18:91:6/127,US,AL,Mobile
 2604:8e80::10:18:94:2/127,US,LA,Minden
 2604:8e80::10:18:112:0/127,US,LA,Shreveport
@@ -5069,7 +5068,7 @@
 2604:8e80::10:18:114:12/127,US,LA,Shreveport
 2604:8e80::10:18:240:13/128,US,LA,Fenton
 2604:8e80::10:18:240:43/128,US,LA,Breaux Bdg
-2604:8e80::10:18:240:87/128,US,LA,Shreveport
+2604:8e80::10:18:240:87/128,US,LA,Mansura
 2604:8e80::10:18:250:5/128,US,LA,Mamou
 2604:8e80::10:18:250:40/128,US,LA,De Ridder
 2604:8e80::10:18:250:44/128,US,LA,Sulphur
